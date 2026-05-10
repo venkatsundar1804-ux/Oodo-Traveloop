@@ -1,0 +1,16 @@
+node_modules
+*.log
+.env
+.env.local
+.env.*.local
+dist
+build
+coverage
+.vite
+.DS_Store
+backend/generated
+backend/data
+backend/backend/data
+backend/uploads
+backend/prisma/dev.db
+backend/prisma/dev.db-journal

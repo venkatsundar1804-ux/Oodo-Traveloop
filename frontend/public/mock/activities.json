@@ -1,0 +1,818 @@
+[
+  {
+    "id": "activity-1",
+    "title": "Sunrise Volcano Trek",
+    "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80",
+    "duration": "1 hour",
+    "estimatedCost": "$146",
+    "category": "adventure"
+  },
+  {
+    "id": "activity-2",
+    "title": "Night Market Street Food Crawl",
+    "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80",
+    "duration": "2 hours",
+    "estimatedCost": "$80",
+    "category": "food"
+  },
+  {
+    "id": "activity-3",
+    "title": "Old Town Architecture Walk",
+    "image": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1200&q=80",
+    "duration": "3 hours",
+    "estimatedCost": "$147",
+    "category": "sightseeing"
+  },
+  {
+    "id": "activity-4",
+    "title": "Backpacker Harbor Ferry Pass",
+    "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80",
+    "duration": "4 hours",
+    "estimatedCost": "$151",
+    "category": "budget"
+  },
+  {
+    "id": "activity-5",
+    "title": "Canyon Zipline Circuit",
+    "image": "https://images.unsplash.com/photo-1527631746610-bca00a040d60?auto=format&fit=crop&w=1200&q=80",
+    "duration": "5 hours",
+    "estimatedCost": "$27",
+    "category": "adventure"
+  },
+  {
+    "id": "activity-6",
+    "title": "Rooftop Cooking Workshop",
+    "image": "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=1200&q=80",
+    "duration": "Half day",
+    "estimatedCost": "$55",
+    "category": "food"
+  },
+  {
+    "id": "activity-7",
+    "title": "Palace and Garden Entry Pass",
+    "image": "https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&w=1200&q=80",
+    "duration": "Full day",
+    "estimatedCost": "$66",
+    "category": "sightseeing"
+  },
+  {
+    "id": "activity-8",
+    "title": "Local Museum Free Day Route",
+    "image": "https://images.unsplash.com/photo-1518998053901-5348d3961a04?auto=format&fit=crop&w=1200&q=80",
+    "duration": "1 hour",
+    "estimatedCost": "$98",
+    "category": "budget"
+  },
+  {
+    "id": "activity-9",
+    "title": "Hidden Waterfall Hike",
+    "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80",
+    "duration": "2 hours",
+    "estimatedCost": "$13",
+    "category": "adventure"
+  },
+  {
+    "id": "activity-10",
+    "title": "Bicycle Vineyard Tour",
+    "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80",
+    "duration": "3 hours",
+    "estimatedCost": "$128",
+    "category": "food"
+  },
+  {
+    "id": "activity-11",
+    "title": "Sunset Sailboat Cruise",
+    "image": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1200&q=80",
+    "duration": "4 hours",
+    "estimatedCost": "$91",
+    "category": "sightseeing"
+  },
+  {
+    "id": "activity-12",
+    "title": "Desert Safari & Dune Bashing",
+    "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80",
+    "duration": "5 hours",
+    "estimatedCost": "$64",
+    "category": "budget"
+  },
+  {
+    "id": "activity-13",
+    "title": "Historic Castle Guided Tour",
+    "image": "https://images.unsplash.com/photo-1527631746610-bca00a040d60?auto=format&fit=crop&w=1200&q=80",
+    "duration": "Half day",
+    "estimatedCost": "$79",
+    "category": "adventure"
+  },
+  {
+    "id": "activity-14",
+    "title": "Local Coffee Tasting Experience",
+    "image": "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=1200&q=80",
+    "duration": "Full day",
+    "estimatedCost": "$82",
+    "category": "food"
+  },
+  {
+    "id": "activity-15",
+    "title": "Hot Air Balloon Ride",
+    "image": "https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&w=1200&q=80",
+    "duration": "1 hour",
+    "estimatedCost": "$18",
+    "category": "sightseeing"
+  },
+  {
+    "id": "activity-16",
+    "title": "Scuba Diving Reef Exploration",
+    "image": "https://images.unsplash.com/photo-1518998053901-5348d3961a04?auto=format&fit=crop&w=1200&q=80",
+    "duration": "2 hours",
+    "estimatedCost": "$132",
+    "category": "budget"
+  },
+  {
+    "id": "activity-17",
+    "title": "Traditional Pottery Making",
+    "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80",
+    "duration": "3 hours",
+    "estimatedCost": "$95",
+    "category": "adventure"
+  },
+  {
+    "id": "activity-18",
+    "title": "City Highlights Bus Tour",
+    "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80",
+    "duration": "4 hours",
+    "estimatedCost": "$22",
+    "category": "food"
+  },
+  {
+    "id": "activity-19",
+    "title": "Botanical Garden Picnic",
+    "image": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1200&q=80",
+    "duration": "5 hours",
+    "estimatedCost": "$103",
+    "category": "sightseeing"
+  },
+  {
+    "id": "activity-20",
+    "title": "Underground Cave Exploration",
+    "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80",
+    "duration": "Half day",
+    "estimatedCost": "$88",
+    "category": "budget"
+  },
+  {
+    "id": "activity-21",
+    "title": "Street Art Walking Tour",
+    "image": "https://images.unsplash.com/photo-1527631746610-bca00a040d60?auto=format&fit=crop&w=1200&q=80",
+    "duration": "Full day",
+    "estimatedCost": "$24",
+    "category": "adventure"
+  },
+  {
+    "id": "activity-22",
+    "title": "Helicopter City Flight",
+    "image": "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=1200&q=80",
+    "duration": "1 hour",
+    "estimatedCost": "$10",
+    "category": "food"
+  },
+  {
+    "id": "activity-23",
+    "title": "Kayaking Through Mangroves",
+    "image": "https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&w=1200&q=80",
+    "duration": "2 hours",
+    "estimatedCost": "$110",
+    "category": "sightseeing"
+  },
+  {
+    "id": "activity-24",
+    "title": "Local Craft Brewery Tour",
+    "image": "https://images.unsplash.com/photo-1518998053901-5348d3961a04?auto=format&fit=crop&w=1200&q=80",
+    "duration": "3 hours",
+    "estimatedCost": "$116",
+    "category": "budget"
+  },
+  {
+    "id": "activity-25",
+    "title": "Mountain Biking Trail",
+    "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80",
+    "duration": "4 hours",
+    "estimatedCost": "$142",
+    "category": "adventure"
+  },
+  {
+    "id": "activity-26",
+    "title": "Ghost Tour of the City",
+    "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80",
+    "duration": "5 hours",
+    "estimatedCost": "$60",
+    "category": "food"
+  },
+  {
+    "id": "activity-27",
+    "title": "Paragliding Adventure",
+    "image": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1200&q=80",
+    "duration": "Half day",
+    "estimatedCost": "$120",
+    "category": "sightseeing"
+  },
+  {
+    "id": "activity-28",
+    "title": "Culinary Masterclass",
+    "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80",
+    "duration": "Full day",
+    "estimatedCost": "$59",
+    "category": "budget"
+  },
+  {
+    "id": "activity-29",
+    "title": "Whale Watching Excursion",
+    "image": "https://images.unsplash.com/photo-1527631746610-bca00a040d60?auto=format&fit=crop&w=1200&q=80",
+    "duration": "1 hour",
+    "estimatedCost": "$77",
+    "category": "adventure"
+  },
+  {
+    "id": "activity-30",
+    "title": "Temple Photography Walk",
+    "image": "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=1200&q=80",
+    "duration": "2 hours",
+    "estimatedCost": "$96",
+    "category": "food"
+  },
+  {
+    "id": "activity-31",
+    "title": "Surfing Lesson for Beginners",
+    "image": "https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&w=1200&q=80",
+    "duration": "3 hours",
+    "estimatedCost": "$43",
+    "category": "sightseeing"
+  },
+  {
+    "id": "activity-32",
+    "title": "Jazz Club Hopping",
+    "image": "https://images.unsplash.com/photo-1518998053901-5348d3961a04?auto=format&fit=crop&w=1200&q=80",
+    "duration": "4 hours",
+    "estimatedCost": "$42",
+    "category": "budget"
+  },
+  {
+    "id": "activity-33",
+    "title": "Alpine Skiing Day Pass",
+    "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80",
+    "duration": "5 hours",
+    "estimatedCost": "$82",
+    "category": "adventure"
+  },
+  {
+    "id": "activity-34",
+    "title": "Farm-to-Table Dining Experience",
+    "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80",
+    "duration": "Half day",
+    "estimatedCost": "$54",
+    "category": "food"
+  },
+  {
+    "id": "activity-35",
+    "title": "Traditional Dance Performance",
+    "image": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1200&q=80",
+    "duration": "Full day",
+    "estimatedCost": "$150",
+    "category": "sightseeing"
+  },
+  {
+    "id": "activity-36",
+    "title": "Bungee Jumping",
+    "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80",
+    "duration": "1 hour",
+    "estimatedCost": "$56",
+    "category": "budget"
+  },
+  {
+    "id": "activity-37",
+    "title": "Wildlife Safari Drive",
+    "image": "https://images.unsplash.com/photo-1527631746610-bca00a040d60?auto=format&fit=crop&w=1200&q=80",
+    "duration": "2 hours",
+    "estimatedCost": "$113",
+    "category": "adventure"
+  },
+  {
+    "id": "activity-38",
+    "title": "River Rafting Expedition",
+    "image": "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=1200&q=80",
+    "duration": "3 hours",
+    "estimatedCost": "$126",
+    "category": "food"
+  },
+  {
+    "id": "activity-39",
+    "title": "Chocolate Making Workshop",
+    "image": "https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&w=1200&q=80",
+    "duration": "4 hours",
+    "estimatedCost": "$16",
+    "category": "sightseeing"
+  },
+  {
+    "id": "activity-40",
+    "title": "Catamaran Snorkeling Trip",
+    "image": "https://images.unsplash.com/photo-1518998053901-5348d3961a04?auto=format&fit=crop&w=1200&q=80",
+    "duration": "5 hours",
+    "estimatedCost": "$61",
+    "category": "budget"
+  },
+  {
+    "id": "activity-41",
+    "title": "Ancient Ruins Discovery",
+    "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80",
+    "duration": "Half day",
+    "estimatedCost": "$42",
+    "category": "adventure"
+  },
+  {
+    "id": "activity-42",
+    "title": "Boutique Shopping Tour",
+    "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80",
+    "duration": "Full day",
+    "estimatedCost": "$90",
+    "category": "food"
+  },
+  {
+    "id": "activity-43",
+    "title": "Gourmet Cheese Tasting",
+    "image": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1200&q=80",
+    "duration": "1 hour",
+    "estimatedCost": "$109",
+    "category": "sightseeing"
+  },
+  {
+    "id": "activity-44",
+    "title": "Skydiving Over the Bay",
+    "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80",
+    "duration": "2 hours",
+    "estimatedCost": "$153",
+    "category": "budget"
+  },
+  {
+    "id": "activity-45",
+    "title": "Sunset Yoga on the Beach",
+    "image": "https://images.unsplash.com/photo-1527631746610-bca00a040d60?auto=format&fit=crop&w=1200&q=80",
+    "duration": "3 hours",
+    "estimatedCost": "$11",
+    "category": "adventure"
+  },
+  {
+    "id": "activity-46",
+    "title": "Local Fishing Trip",
+    "image": "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=1200&q=80",
+    "duration": "4 hours",
+    "estimatedCost": "$150",
+    "category": "food"
+  },
+  {
+    "id": "activity-47",
+    "title": "Zip-lining Through the Canopy",
+    "image": "https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&w=1200&q=80",
+    "duration": "5 hours",
+    "estimatedCost": "$98",
+    "category": "sightseeing"
+  },
+  {
+    "id": "activity-48",
+    "title": "Historic Neighborhood Walk",
+    "image": "https://images.unsplash.com/photo-1518998053901-5348d3961a04?auto=format&fit=crop&w=1200&q=80",
+    "duration": "Half day",
+    "estimatedCost": "$69",
+    "category": "budget"
+  },
+  {
+    "id": "activity-49",
+    "title": "Tea Plantation Tour",
+    "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80",
+    "duration": "Full day",
+    "estimatedCost": "$120",
+    "category": "adventure"
+  },
+  {
+    "id": "activity-50",
+    "title": "Private Yatch Charter",
+    "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80",
+    "duration": "1 hour",
+    "estimatedCost": "$41",
+    "category": "food"
+  },
+  {
+    "id": "activity-51",
+    "title": "Caving and Spelunking",
+    "image": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1200&q=80",
+    "duration": "2 hours",
+    "estimatedCost": "$10",
+    "category": "sightseeing"
+  },
+  {
+    "id": "activity-52",
+    "title": "Gourmet Chocolate Tasting",
+    "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80",
+    "duration": "3 hours",
+    "estimatedCost": "$54",
+    "category": "budget"
+  },
+  {
+    "id": "activity-53",
+    "title": "Bicycle Tour of the Coast",
+    "image": "https://images.unsplash.com/photo-1527631746610-bca00a040d60?auto=format&fit=crop&w=1200&q=80",
+    "duration": "4 hours",
+    "estimatedCost": "$125",
+    "category": "adventure"
+  },
+  {
+    "id": "activity-54",
+    "title": "Traditional Tea Ceremony",
+    "image": "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=1200&q=80",
+    "duration": "5 hours",
+    "estimatedCost": "$146",
+    "category": "food"
+  },
+  {
+    "id": "activity-55",
+    "title": "Rock Climbing Introductory Class",
+    "image": "https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&w=1200&q=80",
+    "duration": "Half day",
+    "estimatedCost": "$59",
+    "category": "sightseeing"
+  },
+  {
+    "id": "activity-56",
+    "title": "Local Market Photography",
+    "image": "https://images.unsplash.com/photo-1518998053901-5348d3961a04?auto=format&fit=crop&w=1200&q=80",
+    "duration": "Full day",
+    "estimatedCost": "$104",
+    "category": "budget"
+  },
+  {
+    "id": "activity-57",
+    "title": "Guided Glacier Hike",
+    "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80",
+    "duration": "1 hour",
+    "estimatedCost": "$12",
+    "category": "adventure"
+  },
+  {
+    "id": "activity-58",
+    "title": "Snorkeling with Sea Turtles",
+    "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80",
+    "duration": "2 hours",
+    "estimatedCost": "$134",
+    "category": "food"
+  },
+  {
+    "id": "activity-59",
+    "title": "Luxury Spa Day",
+    "image": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1200&q=80",
+    "duration": "3 hours",
+    "estimatedCost": "$101",
+    "category": "sightseeing"
+  },
+  {
+    "id": "activity-60",
+    "title": "Cultural Heritage Tour",
+    "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80",
+    "duration": "4 hours",
+    "estimatedCost": "$74",
+    "category": "budget"
+  },
+  {
+    "id": "activity-61",
+    "title": "Wine Tasting in the Valley",
+    "image": "https://images.unsplash.com/photo-1527631746610-bca00a040d60?auto=format&fit=crop&w=1200&q=80",
+    "duration": "5 hours",
+    "estimatedCost": "$151",
+    "category": "adventure"
+  },
+  {
+    "id": "activity-62",
+    "title": "Off-Road Jeep Tour",
+    "image": "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=1200&q=80",
+    "duration": "Half day",
+    "estimatedCost": "$84",
+    "category": "food"
+  },
+  {
+    "id": "activity-63",
+    "title": "Historical Museum Pass",
+    "image": "https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&w=1200&q=80",
+    "duration": "Full day",
+    "estimatedCost": "$96",
+    "category": "sightseeing"
+  },
+  {
+    "id": "activity-64",
+    "title": "Stand-Up Paddleboarding",
+    "image": "https://images.unsplash.com/photo-1518998053901-5348d3961a04?auto=format&fit=crop&w=1200&q=80",
+    "duration": "1 hour",
+    "estimatedCost": "$70",
+    "category": "budget"
+  },
+  {
+    "id": "activity-65",
+    "title": "Sailing Lesson",
+    "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80",
+    "duration": "2 hours",
+    "estimatedCost": "$40",
+    "category": "adventure"
+  },
+  {
+    "id": "activity-66",
+    "title": "Local Artisan Workshop",
+    "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80",
+    "duration": "3 hours",
+    "estimatedCost": "$159",
+    "category": "food"
+  },
+  {
+    "id": "activity-67",
+    "title": "Night Photography Tour",
+    "image": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1200&q=80",
+    "duration": "4 hours",
+    "estimatedCost": "$133",
+    "category": "sightseeing"
+  },
+  {
+    "id": "activity-68",
+    "title": "Deep Sea Fishing",
+    "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80",
+    "duration": "5 hours",
+    "estimatedCost": "$34",
+    "category": "budget"
+  },
+  {
+    "id": "activity-69",
+    "title": "Traditional Weaving Class",
+    "image": "https://images.unsplash.com/photo-1527631746610-bca00a040d60?auto=format&fit=crop&w=1200&q=80",
+    "duration": "Half day",
+    "estimatedCost": "$15",
+    "category": "adventure"
+  },
+  {
+    "id": "activity-70",
+    "title": "Helicopter Glacier Landing",
+    "image": "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=1200&q=80",
+    "duration": "Full day",
+    "estimatedCost": "$67",
+    "category": "food"
+  },
+  {
+    "id": "activity-71",
+    "title": "Guided Meditation Retreat",
+    "image": "https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&w=1200&q=80",
+    "duration": "1 hour",
+    "estimatedCost": "$50",
+    "category": "sightseeing"
+  },
+  {
+    "id": "activity-72",
+    "title": "Local Food Truck Tour",
+    "image": "https://images.unsplash.com/photo-1518998053901-5348d3961a04?auto=format&fit=crop&w=1200&q=80",
+    "duration": "2 hours",
+    "estimatedCost": "$23",
+    "category": "budget"
+  },
+  {
+    "id": "activity-73",
+    "title": "Kite Surfing Lesson",
+    "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80",
+    "duration": "3 hours",
+    "estimatedCost": "$137",
+    "category": "adventure"
+  },
+  {
+    "id": "activity-74",
+    "title": "Ancient Temple Sunrise",
+    "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80",
+    "duration": "4 hours",
+    "estimatedCost": "$34",
+    "category": "food"
+  },
+  {
+    "id": "activity-75",
+    "title": "Gourmet Wine and Cheese Pairing",
+    "image": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1200&q=80",
+    "duration": "5 hours",
+    "estimatedCost": "$61",
+    "category": "sightseeing"
+  },
+  {
+    "id": "activity-76",
+    "title": "City Panorama Gondola Ride",
+    "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80",
+    "duration": "Half day",
+    "estimatedCost": "$153",
+    "category": "budget"
+  },
+  {
+    "id": "activity-77",
+    "title": "Bicycle Tour of the City",
+    "image": "https://images.unsplash.com/photo-1527631746610-bca00a040d60?auto=format&fit=crop&w=1200&q=80",
+    "duration": "Full day",
+    "estimatedCost": "$133",
+    "category": "adventure"
+  },
+  {
+    "id": "activity-78",
+    "title": "Private Cooking Class with a Chef",
+    "image": "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=1200&q=80",
+    "duration": "1 hour",
+    "estimatedCost": "$80",
+    "category": "food"
+  },
+  {
+    "id": "activity-79",
+    "title": "Sunset Horseback Riding",
+    "image": "https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&w=1200&q=80",
+    "duration": "2 hours",
+    "estimatedCost": "$105",
+    "category": "sightseeing"
+  },
+  {
+    "id": "activity-80",
+    "title": "Local Brewery and Distillery Tour",
+    "image": "https://images.unsplash.com/photo-1518998053901-5348d3961a04?auto=format&fit=crop&w=1200&q=80",
+    "duration": "3 hours",
+    "estimatedCost": "$127",
+    "category": "budget"
+  },
+  {
+    "id": "activity-81",
+    "title": "Guided Nature Walk",
+    "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80",
+    "duration": "4 hours",
+    "estimatedCost": "$46",
+    "category": "adventure"
+  },
+  {
+    "id": "activity-82",
+    "title": "Scuba Diving Shipwreck Exploration",
+    "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80",
+    "duration": "5 hours",
+    "estimatedCost": "$98",
+    "category": "food"
+  },
+  {
+    "id": "activity-83",
+    "title": "Traditional Music Concert",
+    "image": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1200&q=80",
+    "duration": "Half day",
+    "estimatedCost": "$54",
+    "category": "sightseeing"
+  },
+  {
+    "id": "activity-84",
+    "title": "Mountain Hiking Expedition",
+    "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80",
+    "duration": "Full day",
+    "estimatedCost": "$23",
+    "category": "budget"
+  },
+  {
+    "id": "activity-85",
+    "title": "Local Market Shopping",
+    "image": "https://images.unsplash.com/photo-1527631746610-bca00a040d60?auto=format&fit=crop&w=1200&q=80",
+    "duration": "1 hour",
+    "estimatedCost": "$92",
+    "category": "adventure"
+  },
+  {
+    "id": "activity-86",
+    "title": "River Cruise and Dinner",
+    "image": "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=1200&q=80",
+    "duration": "2 hours",
+    "estimatedCost": "$105",
+    "category": "food"
+  },
+  {
+    "id": "activity-87",
+    "title": "Historical City Tour",
+    "image": "https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&w=1200&q=80",
+    "duration": "3 hours",
+    "estimatedCost": "$28",
+    "category": "sightseeing"
+  },
+  {
+    "id": "activity-88",
+    "title": "Bicycle Tour of the Countryside",
+    "image": "https://images.unsplash.com/photo-1518998053901-5348d3961a04?auto=format&fit=crop&w=1200&q=80",
+    "duration": "4 hours",
+    "estimatedCost": "$39",
+    "category": "budget"
+  },
+  {
+    "id": "activity-89",
+    "title": "Private Yoga Session",
+    "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80",
+    "duration": "5 hours",
+    "estimatedCost": "$127",
+    "category": "adventure"
+  },
+  {
+    "id": "activity-90",
+    "title": "Local Farm Tour",
+    "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80",
+    "duration": "Half day",
+    "estimatedCost": "$60",
+    "category": "food"
+  },
+  {
+    "id": "activity-91",
+    "title": "Sailing the Archipelago",
+    "image": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1200&q=80",
+    "duration": "Full day",
+    "estimatedCost": "$28",
+    "category": "sightseeing"
+  },
+  {
+    "id": "activity-92",
+    "title": "Gourmet Food Walking Tour",
+    "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80",
+    "duration": "1 hour",
+    "estimatedCost": "$53",
+    "category": "budget"
+  },
+  {
+    "id": "activity-93",
+    "title": "Cultural Museum Pass",
+    "image": "https://images.unsplash.com/photo-1527631746610-bca00a040d60?auto=format&fit=crop&w=1200&q=80",
+    "duration": "2 hours",
+    "estimatedCost": "$22",
+    "category": "adventure"
+  },
+  {
+    "id": "activity-94",
+    "title": "Guided Bird Watching",
+    "image": "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=1200&q=80",
+    "duration": "3 hours",
+    "estimatedCost": "$138",
+    "category": "food"
+  },
+  {
+    "id": "activity-95",
+    "title": "Stand-Up Paddleboarding Lesson",
+    "image": "https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&w=1200&q=80",
+    "duration": "4 hours",
+    "estimatedCost": "$89",
+    "category": "sightseeing"
+  },
+  {
+    "id": "activity-96",
+    "title": "Local Artisan Crafting",
+    "image": "https://images.unsplash.com/photo-1518998053901-5348d3961a04?auto=format&fit=crop&w=1200&q=80",
+    "duration": "5 hours",
+    "estimatedCost": "$43",
+    "category": "budget"
+  },
+  {
+    "id": "activity-97",
+    "title": "Night Safari",
+    "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80",
+    "duration": "Half day",
+    "estimatedCost": "$69",
+    "category": "adventure"
+  },
+  {
+    "id": "activity-98",
+    "title": "Deep Sea Scuba Diving",
+    "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80",
+    "duration": "Full day",
+    "estimatedCost": "$16",
+    "category": "food"
+  },
+  {
+    "id": "activity-99",
+    "title": "Traditional Cooking Lesson",
+    "image": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1200&q=80",
+    "duration": "1 hour",
+    "estimatedCost": "$93",
+    "category": "sightseeing"
+  },
+  {
+    "id": "activity-100",
+    "title": "Helicopter City Tour",
+    "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80",
+    "duration": "2 hours",
+    "estimatedCost": "$49",
+    "category": "budget"
+  },
+  {
+    "id": "activity-101",
+    "title": "Guided Hiking Tour",
+    "image": "https://images.unsplash.com/photo-1527631746610-bca00a040d60?auto=format&fit=crop&w=1200&q=80",
+    "duration": "3 hours",
+    "estimatedCost": "$11",
+    "category": "adventure"
+  },
+  {
+    "id": "activity-102",
+    "title": "Sunset Catamaran Cruise",
+    "image": "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=1200&q=80",
+    "duration": "4 hours",
+    "estimatedCost": "$63",
+    "category": "food"
+  }
+]
