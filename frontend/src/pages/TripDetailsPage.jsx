@@ -18,8 +18,17 @@ function DetailPill({ label, value }) {
   );
 }
 
-function ItineraryTimeline({ itinerary }) {
-  if (!itinerary.length) {
+function ActivityPill({ activity }) {
+  return (
+    <div className="rounded-[1rem] bg-slate-50 px-4 py-3">
+      <p className="text-xs uppercase tracking-[0.2em] text-sky-500">{activity.time || "12:00"}</p>
+      <p className="mt-2 text-sm font-medium text-slate-900">{activity.title || "Untitled activity"}</p>
+    </div>
+  );
+}
+
+function ItineraryTimeline({ cities, legacyItinerary }) {
+  if (!cities.length && !legacyItinerary.length) {
     return (
       <div className="rounded-[2rem] bg-white p-6 text-sm text-slate-500 shadow-[0_18px_40px_rgba(118,146,178,0.12)]">
         No itinerary entries yet. Start adding day-by-day plans in the builder flow.
@@ -27,9 +36,62 @@ function ItineraryTimeline({ itinerary }) {
     );
   }
 
+  if (cities.length) {
+    return (
+      <div className="space-y-5">
+        {cities.map((city, cityIndex) => (
+          <motion.section
+            key={city.id}
+            initial={{ opacity: 0, y: 16 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: cityIndex * 0.06 }}
+            className="rounded-[2rem] bg-white p-5 shadow-[0_18px_40px_rgba(118,146,178,0.12)]"
+          >
+            <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+              <div>
+                <p className="text-xs uppercase tracking-[0.22em] text-sky-500">Stop {cityIndex + 1}</p>
+                <h3 className="mt-2 text-2xl font-semibold text-slate-900">{city.name}</h3>
+                <p className="mt-1 text-sm text-slate-500">{city.country}</p>
+              </div>
+              <div className="rounded-full bg-slate-100 px-4 py-2 text-sm text-slate-600">
+                {city.days.length} days
+              </div>
+            </div>
+
+            <div className="mt-5 space-y-4">
+              {city.days.map((day) => (
+                <div key={day.id} className="rounded-[1.4rem] border border-slate-200 bg-slate-50/70 p-4">
+                  <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+                    <div>
+                      <p className="text-sm font-semibold text-slate-900">{day.label}</p>
+                      <p className="mt-1 text-sm text-slate-500">{day.theme || "No theme added yet."}</p>
+                    </div>
+                    <span className="rounded-full bg-white px-3 py-1 text-xs text-slate-500">
+                      {day.activities.length} activities
+                    </span>
+                  </div>
+
+                  <div className="mt-4 grid gap-3 md:grid-cols-2">
+                    {day.activities.length ? (
+                      day.activities.map((activity) => <ActivityPill key={activity.id} activity={activity} />)
+                    ) : (
+                      <div className="rounded-[1rem] border border-dashed border-slate-200 bg-white px-4 py-4 text-sm text-slate-500">
+                        No activities saved for this day yet.
+                      </div>
+                    )}
+                  </div>
+                </div>
+              ))}
+            </div>
+          </motion.section>
+        ))}
+      </div>
+    );
+  }
+
   return (
     <div className="space-y-4">
-      {itinerary.map((day, index) => (
+      {legacyItinerary.map((day, index) => (
         <motion.div
           key={day.id}
           initial={{ opacity: 0, y: 16 }}
@@ -54,14 +116,20 @@ export default function TripDetailsPage() {
   const { tripId } = useParams();
   const { token } = useAuth();
   const [trip, setTrip] = useState(null);
+  const [itineraryCities, setItineraryCities] = useState([]);
   const [error, setError] = useState("");
   const [shareMessage, setShareMessage] = useState("");
 
   useEffect(() => {
     const loadTrip = async () => {
       try {
-        const data = await tripApi.getById(token, tripId);
-        setTrip(data);
+        setError("");
+        const [tripData, itineraryData] = await Promise.all([
+          tripApi.getById(token, tripId),
+          tripApi.getItinerary(token, tripId)
+        ]);
+        setTrip(tripData);
+        setItineraryCities(itineraryData?.cities || []);
       } catch (requestError) {
         const message = requestError.response?.data?.message || "Unable to load trip.";
         setError(message);
@@ -79,6 +147,11 @@ export default function TripDetailsPage() {
   if (!trip) {
     return <LoadingScreen title="Loading trip" subtitle="Gathering visuals, timeline, and sharing tools." />;
   }
+
+  const tripBudgetValue =
+    trip.budget && typeof trip.budget === "object"
+      ? Number(trip.budget.totalBudget || 0)
+      : Number(trip.budget || 0);
 
   const copyShareUrl = async () => {
     try {
@@ -120,7 +193,7 @@ export default function TripDetailsPage() {
           <div className="grid gap-3 sm:grid-cols-3">
             <DetailPill label="Start" value={formatDate(trip.startDate)} />
             <DetailPill label="End" value={formatDate(trip.endDate)} />
-            <DetailPill label="Budget" value={`$${Number(trip.budget || 0).toFixed(2)}`} />
+            <DetailPill label="Budget" value={`$${tripBudgetValue.toFixed(2)}`} />
           </div>
 
           <p className="text-sm leading-7 text-slate-500">
@@ -135,8 +208,14 @@ export default function TripDetailsPage() {
               Add places from explore
             </Link>
             <Link
-              to={`/trips/${tripId}/journal`}
+              to={`/itinerary-builder?tripId=${tripId}`}
               className="inline-flex rounded-full bg-gradient-to-r from-cyan-500 to-blue-500 px-5 py-3 text-sm font-semibold text-slate-950 shadow-[0_16px_32px_rgba(14,165,233,0.2)]"
+            >
+              Open itinerary builder
+            </Link>
+            <Link
+              to={`/trips/${tripId}/journal`}
+              className="inline-flex rounded-full bg-slate-100 px-5 py-3 text-sm font-semibold text-slate-700 transition hover:bg-slate-200"
             >
               Open journal
             </Link>
@@ -157,7 +236,7 @@ export default function TripDetailsPage() {
           <p className="text-xs uppercase tracking-[0.26em] text-slate-400">Itinerary timeline</p>
           <h2 className="mt-2 text-2xl font-semibold text-slate-900">Trip flow</h2>
         </div>
-        <ItineraryTimeline itinerary={trip.itinerary || []} />
+        <ItineraryTimeline cities={itineraryCities} legacyItinerary={trip.itinerary || []} />
       </section>
     </div>
   );

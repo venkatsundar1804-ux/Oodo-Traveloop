@@ -4,6 +4,7 @@ import { arrayMove, SortableContext, useSortable, verticalListSortingStrategy } 
 import { CSS } from "@dnd-kit/utilities";
 import { motion } from "framer-motion";
 import { toast } from "react-hot-toast";
+import { useSearchParams } from "react-router-dom";
 import LoadingScreen from "../components/LoadingScreen.jsx";
 import StatePanel from "../components/StatePanel.jsx";
 import { useAuth } from "../context/AuthContext.jsx";
@@ -149,6 +150,7 @@ function DayTimelineCard({ cityId, day, dayIndex, onAddActivity }) {
 
 export default function ItineraryBuilderPage() {
   const { token } = useAuth();
+  const [searchParams] = useSearchParams();
   const {
     cities,
     selectedCityId,
@@ -168,6 +170,7 @@ export default function ItineraryBuilderPage() {
   const [isSaving, setIsSaving] = useState(false);
   const [error, setError] = useState("");
   const sensors = useSensors(useSensor(PointerSensor, { activationConstraint: { distance: 8 } }));
+  const requestedTripId = searchParams.get("tripId") || "";
 
   const selectedCity = useMemo(
     () => cities.find((city) => city.id === selectedCityId) || cities[0] || null,
@@ -190,8 +193,8 @@ export default function ItineraryBuilderPage() {
         setError("");
         const data = await tripApi.list(token);
         setTrips(data);
-        const firstTripId = data[0]?.id || "";
-        setActiveTripId(firstTripId);
+        const preferredTripId = data.find((trip) => trip.id === requestedTripId)?.id || data[0]?.id || "";
+        setActiveTripId(preferredTripId);
       } catch (requestError) {
         const message = requestError.response?.data?.message || "Unable to load trips.";
         setError(message);
@@ -202,7 +205,7 @@ export default function ItineraryBuilderPage() {
     };
 
     loadTrips();
-  }, [token]);
+  }, [requestedTripId, token]);
 
   useEffect(() => {
     if (!activeTripId) {

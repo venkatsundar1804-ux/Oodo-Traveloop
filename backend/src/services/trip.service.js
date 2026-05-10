@@ -25,16 +25,16 @@ const normalizeBudgetResponse = (budget, expenseEntries = []) => {
   };
 };
 
-const budgetUpdateFromPayload = (payload = {}, existingBudget = {}) => ({
-  totalBudget: Number(payload.totalBudget ?? existingBudget.totalBudget ?? 0),
-  estimatedSpent: Number(payload.estimatedSpent ?? existingBudget.estimatedSpent ?? 0),
-  actualSpent: Number(payload.actualSpent ?? existingBudget.actualSpent ?? 0),
-  lodgingBudget: Number(payload.lodgingBudget ?? existingBudget.lodgingBudget ?? 0),
-  transportBudget: Number(payload.transportBudget ?? existingBudget.transportBudget ?? 0),
-  foodBudget: Number(payload.foodBudget ?? existingBudget.foodBudget ?? 0),
-  activityBudget: Number(payload.activityBudget ?? existingBudget.activityBudget ?? 0),
-  miscellaneous: Number(payload.miscellaneous ?? existingBudget.miscellaneous ?? 0),
-  currency: payload.currency || existingBudget.currency || "USD"
+const budgetUpdateFromPayload = (payload = {}, existingBudget = null) => ({
+  totalBudget: Number(payload.totalBudget ?? existingBudget?.totalBudget ?? 0),
+  estimatedSpent: Number(payload.estimatedSpent ?? existingBudget?.estimatedSpent ?? 0),
+  actualSpent: Number(payload.actualSpent ?? existingBudget?.actualSpent ?? 0),
+  lodgingBudget: Number(payload.lodgingBudget ?? existingBudget?.lodgingBudget ?? 0),
+  transportBudget: Number(payload.transportBudget ?? existingBudget?.transportBudget ?? 0),
+  foodBudget: Number(payload.foodBudget ?? existingBudget?.foodBudget ?? 0),
+  activityBudget: Number(payload.activityBudget ?? existingBudget?.activityBudget ?? 0),
+  miscellaneous: Number(payload.miscellaneous ?? existingBudget?.miscellaneous ?? 0),
+  currency: payload.currency || existingBudget?.currency || "USD"
 });
 
 const shouldUseLocalTripStore = async (userId) => {
@@ -293,6 +293,14 @@ export const getTripItineraryBuilderForUser = async (tripId, userId) => {
     }
   } else if (trip.itineraryBuilder?.length) {
     cities = normalizeBuilderCities(trip.itineraryBuilder);
+  }
+
+  if (!cities.length) {
+    cities = createStarterCities({
+      destination: trip.destination || trip.title,
+      startDate: trip.startDate,
+      endDate: trip.endDate
+    });
   }
 
   return {

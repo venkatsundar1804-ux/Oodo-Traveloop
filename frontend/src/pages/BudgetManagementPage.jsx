@@ -40,6 +40,20 @@ const emptyBudget = {
   expenseEntries: []
 };
 
+function normalizeBudgetPayload(result) {
+  const candidate = result?.budget ?? result;
+
+  if (!candidate || typeof candidate !== "object") {
+    return emptyBudget;
+  }
+
+  return {
+    ...emptyBudget,
+    ...candidate,
+    expenseEntries: Array.isArray(candidate.expenseEntries) ? candidate.expenseEntries : []
+  };
+}
+
 function formatCurrency(value, currencyCode = "USD") {
   return new Intl.NumberFormat("en-US", {
     style: "currency",
@@ -125,8 +139,9 @@ export default function BudgetManagementPage() {
         if (nextTripId) {
           setIsBudgetLoading(true);
           const result = await tripApi.getBudget(token, nextTripId);
-          setBudgetData(result.budget || emptyBudget);
-          syncBudgetForm(result.budget || emptyBudget);
+          const nextBudget = normalizeBudgetPayload(result);
+          setBudgetData(nextBudget);
+          syncBudgetForm(nextBudget);
         }
       } catch (requestError) {
         const message = requestError.response?.data?.message || "Unable to load budget workspace.";
@@ -151,8 +166,9 @@ export default function BudgetManagementPage() {
         setIsBudgetLoading(true);
         setError("");
         const result = await tripApi.getBudget(token, selectedTripId);
-        setBudgetData(result.budget || emptyBudget);
-        syncBudgetForm(result.budget || emptyBudget);
+        const nextBudget = normalizeBudgetPayload(result);
+        setBudgetData(nextBudget);
+        syncBudgetForm(nextBudget);
       } catch (requestError) {
         const message = requestError.response?.data?.message || "Unable to load the selected trip budget.";
         setError(message);
@@ -249,8 +265,9 @@ export default function BudgetManagementPage() {
         actualSpent: Number(budgetData.actualSpent || 0)
       });
 
-      setBudgetData(result.budget || emptyBudget);
-      syncBudgetForm(result.budget || emptyBudget);
+      const nextBudget = normalizeBudgetPayload(result);
+      setBudgetData(nextBudget);
+      syncBudgetForm(nextBudget);
       await loadTrips(selectedTripId);
       toast.success("Trip budget saved.");
     } catch (requestError) {
@@ -275,8 +292,9 @@ export default function BudgetManagementPage() {
         totalBudget: Number(budgetData.totalBudget || 0) + Number(addFundsAmount || 0)
       });
 
-      setBudgetData(result.budget || emptyBudget);
-      syncBudgetForm(result.budget || emptyBudget);
+      const nextBudget = normalizeBudgetPayload(result);
+      setBudgetData(nextBudget);
+      syncBudgetForm(nextBudget);
       setAddFundsAmount("");
       await loadTrips(selectedTripId);
       toast.success("More budget added to the trip.");
@@ -310,8 +328,9 @@ export default function BudgetManagementPage() {
         note: expenseForm.note
       });
 
-      setBudgetData(result.budget || emptyBudget);
-      syncBudgetForm(result.budget || emptyBudget);
+      const nextBudget = normalizeBudgetPayload(result);
+      setBudgetData(nextBudget);
+      syncBudgetForm(nextBudget);
       setExpenseForm({
         amount: "",
         category: "miscellaneous",

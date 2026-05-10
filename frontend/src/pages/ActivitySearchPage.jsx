@@ -412,8 +412,8 @@ export default function ActivitySearchPage() {
 
       await tripApi.updateItinerary(token, selectedTripId, nextCities);
       setTripCities(nextCities);
-      setSelectedCityId(nextCities[0]?.id || "");
-      setSelectedDayId(nextCities[0]?.days?.[0]?.id || "");
+      setSelectedCityId(effectiveCityId);
+      setSelectedDayId(effectiveDayId);
       toast.success(`${selectedActivity.title} added to ${trips.find((tripItem) => tripItem.id === selectedTripId)?.title || "your trip"}.`);
       setSelectedActivity(null);
     } catch {
